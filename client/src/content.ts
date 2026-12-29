@@ -1,242 +1,152 @@
-export const content = {
-  ar: {
-    nav: {
-      about: "نبذة تعريفية",
-      projects: "المشاريع",
-      skills: "المهارات",
-      contact: "تواصل معي",
-    },
-    hero: {
-      title: "جواد باسيف",
-      subtitle: "مصمم تفاعل إنساني حاسوبي | باحث تجربة مستخدم",
-      description:
-        "متخصص في تصميم تجارب المستخدم ثنائية اللغة (العربية والإنجليزية) مع خبرة عميقة في بحث المستخدمين وتصميم الواجهات الشاملة. أحول الأفكار المعقدة إلى واجهات سهلة الاستخدام وممتعة.",
-      cta: "استعرض مشاريعي",
-    },
-    about: {
-      title: "نبذة تعريفية",
-      description: `جواد باسيف مصمم تفاعل إنساني حاسوبي (HCI) وباحث تجربة مستخدم متخصص، يجمع بين الخبرة العميقة في تصميم تجارب المستخدم ثنائية اللغة (العربية والإنجليزية) ومهارات بحث قابلية الاستخدام المتقدمة. بخبرته في Figma، يقوم بتحويل الأفكار المعقدة إلى واجهات سهلة الاستخدام وممتعة، مع التركيز على تلبية احتياجات المستخدمين المتنوعة. يلتزم جواد بتقديم حلول تصميمية مبتكرة ومبنية على الأبحاث، تضمن أعلى معايير الجودة وسهولة الوصول.`,
-    },
-    projects: [
-      {
-        id: "mawqif",
-        title: "تطبيق موقف — إعادة تصميم تجربة المستخدم",
-        category: "دراسة حالة UX",
-        image: "/manus-storage/jawad_project_mawqif_e8ee1c37.png",
-        overview:
-          "تطبيق موقف هو نظام للمواقف الذكية يهدف إلى تسهيل عملية البحث عن المواقف وحجزها. واجه التطبيق تحديات كبيرة في قابلية الاستخدام وتجربة المستخدم، مما أثر على رضا المستخدمين وكفاءة استخدامهم.",
-        role: "قادت عملية تجربة المستخدم الشاملة من البداية إلى النهاية، بدءًا من البحث الأولي وتحديد شخصيات المستخدمين، مرورًا بإعادة هيكلة معمارية المعلومات ثنائية اللغة (العربية/الإنجليزية مع دعم RTL و LTR)، وصولاً إلى تصميم النماذج الأولية عالية الدقة واختبار قابلية الاستخدام.",
-        process: [
-          {
-            phase: "البحث",
-            description:
-              "إجراء مقابلات مع المستخدمين، وتحليل المنافسين، وتحديد نقاط الألم والفرص.",
-          },
-          {
-            phase: "التعريف",
-            description:
-              "بناء شخصيات المستخدمين، وتحديد متطلبات المشروع، وإعادة هيكلة معمارية المعلومات.",
-          },
-          {
-            phase: "التصميم",
-            description:
-              "تطوير نماذج أولية متوسطة وعالية الدقة باستخدام Figma، مع الالتزام بمعايير ISO 9241-210:2019 و WCAG 2.1 AA.",
-          },
-          {
-            phase: "الاختبار",
-            description:
-              "إجراء اختبارات قابلية الاستخدام مع 24 مشاركًا لتقييم التصميم وتحديد مجالات التحسين.",
-          },
-        ],
-        results: [
-          "تحسن بنسبة 86% في امتثال قواعس نيلسن الإرشادية (من 2.2/5 إلى 4.1/5)",
-          "تقرير بحثي مفصل وتقرير قابلية الاستخدام",
-          "نموذج أولي نهائي عالي الجودة",
-        ],
-        tools: ["Figma", "ISO 9241-210:2019", "WCAG 2.1 AA"],
-      },
-      {
-        id: "uqu",
-        title: "موقع جامعة أم القرى — تدقيق تصميم شامل",
-        category: "تدقيق إمكانية الوصول",
-        image: "/manus-storage/jawad_project_uqu_9d64580d.png",
-        overview:
-          "كان الهدف من هذا المشروع هو إجراء تدقيق شامل لإمكانية الوصول لموقع جامعة أم القرى، لضمان أن الموقع متاح لجميع المستخدمين، بمن فيهم ذوو الاحتياجات الخاصة.",
-        role: "إجراء تدقيق شامل لإمكانية الوصول للموقع، مع التركيز على 4 مجالات قدرة رئيسية و 8 سيناريوهات إعاقة مختلفة. تحديد عدم الامتثال لمعايير WCAG وتقديم توصيات علاجية تتماشى مع معايير التكنولوجيا المساعدة.",
-        findings: [
-          "تحسين التباين اللوني لضمان قراءة النصوص",
-          "توفير بدائل نصية للصور والعناصر المرئية",
-          "تحسين التنقل باستخدام لوحة المفاتيح",
-          "توفير تسميات توضيحية للفيديوهات",
-          "تحسين هيكل العناوين والملاحة الدلالية",
-        ],
-        standards: ["WCAG 2.1 AA"],
-      },
-    ],
-    skills: {
-      research: {
-        title: "بحث تجربة المستخدم",
-        items: [
-          "تقييم قابلية الاستخدام",
-          "اختبار قابلية الاستخدام",
-          "مقابلات المستخدمين",
-          "تحليل هيوريستي (نيلسن)",
-          "تدقيق إمكانية الوصول WCAG 2.1 AA",
-        ],
-      },
-      design: {
-        title: "تصميم الواجهة والتصميم المرئي",
-        items: [
-          "تصميم واجهة المستخدم",
-          "التصميم المرئي",
-          "هندسة المعلومات",
-          "التصميم الشامل والمقنع",
-          "تصميم تطبيقات الجوال",
-          "تصميم تصور البيانات",
-        ],
-      },
-      accessibility: {
-        title: "إمكانية الوصول",
-        items: ["WCAG 2.1 AA", "ISO 9241-210:2019", "التصميم الشامل"],
-      },
-      tools: {
-        title: "الأدوات والتقنيات",
-        items: [
-          "Figma",
-          "Microsoft Power BI",
-          "Advanced Excel",
-          "HTML, JavaScript, Java, Python",
-        ],
-      },
-    },
-    contact: {
-      title: "تواصل معي",
-      description:
-        "أدعوكم للتواصل معي لاستكشاف كيف يمكن لخبرتي في تصميم تجربة المستخدم أن تساهم في نجاح مشاريعكم.",
-      email: "jawadbasif@gmail.com",
-      phone: "+966 56 258 1566",
-      linkedin: "linkedin.com/in/jawad-basif-693b05310",
-      location: "مكة، المملكة العربية السعودية",
-    },
-  },
-  en: {
-    nav: {
-      about: "About",
-      projects: "Projects",
-      skills: "Skills",
-      contact: "Contact",
-    },
-    hero: {
-      title: "Jawad Basif",
-      subtitle: "HCI Designer & UX Researcher",
-      description:
-        "Specialized in designing bilingual user experiences (Arabic/English) with deep expertise in user research and inclusive interface design. I transform complex ideas into intuitive, delightful interfaces that users love.",
-      cta: "View My Work",
-    },
-    about: {
-      title: "About Me",
-      description: `Jawad Basif is an HCI-specialized designer and UX researcher with deep expertise in bilingual user experience design (Arabic/English) and advanced usability research skills. With proficiency in Figma, I transform complex ideas into intuitive, delightful interfaces while focusing on meeting diverse user needs. I'm committed to delivering innovative, research-driven design solutions that ensure the highest standards of quality and accessibility.`,
-    },
-    projects: [
-      {
-        id: "mawqif",
-        title: "Mawqif Smart Parking App — UX Redesign",
-        category: "UX Case Study",
-        image: "/manus-storage/jawad_project_mawqif_e8ee1c37.png",
-        overview:
-          "Mawqif is a smart parking system designed to simplify the process of finding and booking parking spaces. The app faced significant usability challenges that impacted user satisfaction and efficiency.",
-        role: "Led the end-to-end UX process from initial research and user persona definition, through bilingual information architecture restructuring (Arabic/English with RTL & LTR support), to high-fidelity prototype design and usability testing.",
-        process: [
-          {
-            phase: "Research",
-            description:
-              "Conducted user interviews, competitive analysis, and identified pain points and opportunities.",
-          },
-          {
-            phase: "Define",
-            description:
-              "Built user personas, defined project requirements, and restructured information architecture.",
-          },
-          {
-            phase: "Design",
-            description:
-              "Developed mid and high-fidelity prototypes in Figma, adhering to ISO 9241-210:2019 and WCAG 2.1 AA standards.",
-          },
-          {
-            phase: "Test",
-            description:
-              "Conducted usability testing with 24 participants to evaluate the design and identify improvement areas.",
-          },
-        ],
-        results: [
-          "86% improvement in Nielsen heuristic compliance (2.2 → 4.1/5)",
-          "Comprehensive research synthesis and usability report",
-          "High-quality final prototype",
-        ],
-        tools: ["Figma", "ISO 9241-210:2019", "WCAG 2.1 AA"],
-      },
-      {
-        id: "uqu",
-        title: "Umm Al-Qura University Website — Inclusive Design Audit",
-        category: "Accessibility Audit",
-        image: "/manus-storage/jawad_project_uqu_9d64580d.png",
-        overview:
-          "Conducted a comprehensive accessibility audit of Umm Al-Qura University's website to ensure it is accessible to all users, including those with disabilities.",
-        role: "Performed comprehensive accessibility audit across 4 ability domains and 8 disability scenarios. Identified WCAG non-conformances and proposed remediation aligned with assistive technology standards.",
-        findings: [
-          "Enhanced color contrast for text readability",
-          "Provided text alternatives for images and visual elements",
-          "Improved keyboard navigation",
-          "Added captions for video content",
-          "Improved heading structure and semantic navigation",
-        ],
-        standards: ["WCAG 2.1 AA"],
-      },
-    ],
-    skills: {
-      research: {
-        title: "UX Research",
-        items: [
-          "Usability Evaluation",
-          "Usability Testing",
-          "User Interviews",
-          "Heuristic Analysis (Nielsen)",
-          "WCAG 2.1 AA Accessibility Audits",
-        ],
-      },
-      design: {
-        title: "UI & Visual Design",
-        items: [
-          "User Interface Design",
-          "Visual Design",
-          "Information Architecture",
-          "Inclusive & Persuasive Design",
-          "Mobile Application Design",
-          "Data Visualization Design",
-        ],
-      },
-      accessibility: {
-        title: "Accessibility",
-        items: ["WCAG 2.1 AA", "ISO 9241-210:2019", "Inclusive Design"],
-      },
-      tools: {
-        title: "Tools & Tech",
-        items: [
-          "Figma",
-          "Microsoft Power BI",
-          "Advanced Excel",
-          "HTML, JavaScript, Java, Python",
-        ],
-      },
-    },
-    contact: {
-      title: "Get In Touch",
-      description:
-        "I'd love to hear from you. Let's explore how my UX expertise can contribute to your project's success.",
-      email: "jawadbasif@gmail.com",
-      phone: "+966 56 258 1566",
-      linkedin: "linkedin.com/in/jawad-basif-693b05310",
-      location: "Mecca, Saudi Arabia",
-    },
-  },
+export type Lang = "ar" | "en";
+
+export const links = {
+  rakna: "https://radiant-cheesecake-8c3338.netlify.app/",
+  linkedin: "https://www.linkedin.com/in/jawad-basif-693b05310",
+  github: "https://github.com/jawadbasif",
+  email: "jawadbasif@gmail.com",
 };
+
+const ar = {
+  name: "جواد باسيف",
+  nav: { about: "عني", projects: "المشاريع", skills: "المهارات", contact: "تواصل معي" },
+  other: "English",
+  skip: "انتقل إلى المحتوى",
+  hero: {
+    status: "متاح للعمل",
+    subtitle: "مصمم تجربة مستخدم، وطالب سنة أخيرة في تفاعل الإنسان مع الحاسب",
+    text: "أصمّم خدمات رقمية يفهمها المستعجل وكبير السن، ومن يقرأ بالعربية أو بالإنجليزية.",
+    cta: "جرّب مشروع ركنة",
+    cta2: "تعرّف عليّ",
+    alt1: "الشاشة الرئيسية لتطبيق ركنة بالعربية",
+    alt2: "الشاشة نفسها بالإنجليزية، معكوسة الاتجاه",
+  },
+  about: {
+    title: "بدأت من الميدان، ثم وصلت إلى التصميم",
+    text: [
+      "أنا جواد، أدرس تفاعل الإنسان مع الحاسب في قسم هندسة البرمجيات بجامعة أم القرى، وأتخرج في 2027.",
+      "قبل التصميم نظّمت مخزون التموين في قطار الحرمين السريع، وأعددت تقارير جاهزية المخيمات قبل الحج، وجهّزت أجهزة الفرق الميدانية في الموسم. هناك رأيت كيف يستخدم الناس التقنية وهم تحت ضغط حقيقي، وهذا ما يوجّه تصميمي اليوم.",
+      "وخارج الدراسة، أحب بناء منتجات يستخدمها الناس فعلًا.",
+    ],
+    pathTitle: "محطاتي",
+    path: [
+      ["2026", "برنامج جدة التاريخية، وزارة الثقافة", "متدرب تقنية معلومات وتصميم UI/UX. أعمل على الموقع الإلكتروني، وشاركت بأفكار لتحسين منصة وصل."],
+      ["2026", "ألماسية، موسم الحج", "أخصائي دعم تقني. جهّزت الحواسيب والطابعات وأجهزة Zebra للفرق الميدانية."],
+      ["2025", "رحلات ومنافع", "تابعت جاهزية المخيمات في المشاعر المقدسة، وأعددت تقاريرها ومخططاتها."],
+      ["2024", "قطار الحرمين السريع", "أمين مستودع لدى شركة أبو الجدايل، مسؤول عن مخزون التموين."],
+    ],
+  },
+  projects: { title: "بعض مشاريعي" },
+  rakna: {
+    title: "ركنة: جرّبها بنفسك",
+    text: "نسخة مستقلة عملت عليها وحدي، ومنفصلة عن نسخة مشروع التخرج. تساعدك على إيجاد الموقف وحجزه ودفعه، ويتغير شكلها مع مواسم السعودية.",
+    start: "ابدأ التجربة",
+    open: "افتحها في صفحة مستقلة",
+    frame: "نموذج ركنة التفاعلي",
+    howTitle: "ماذا تجرّب؟",
+    how: [
+      "ادخل بأي رقم يبدأ بـ 05، ورمز التحقق هو 1234.",
+      "أضف سيارة، ثم ابدأ جلسة وقوف.",
+      "من «الحساب»، افتح «ثيم الموسم» واختر رمضان أو الحج.",
+      "بدّل اللغة، ولاحظ كيف ينعكس التصميم كاملًا.",
+    ],
+    note: "كل البيانات تجريبية ولا يوجد دفع حقيقي، وقد يطلب التطبيق إذن الموقع. استعنت بأدوات الذكاء الاصطناعي في كتابة الكود.",
+    seasons: [["ram", "رمضان"], ["eid", "العيد"], ["har", "الحج"], ["nat", "اليوم الوطني"]],
+    resTitle: "الفكرة بدأت من مشروع التخرج",
+    resText: "مع فريق من ستة طلاب، أعدنا تصميم تجربة تطبيق موقف. شارك 54 مستخدمًا في الاستبيان، ثم اختبرنا نموذجين مع 36 و38 مشاركًا. هذه نتائج نسخة الفريق:",
+    res: [
+      ["70.3", "85.3", "درجة سهولة الاستخدام (SUS) من 100"],
+      ["67.5", "80.0", "الدرجة نفسها لعمر 45 فأكثر"],
+      ["90.5%", "95.0%", "المهام المكتملة"],
+    ],
+    from: "كانت",
+    limit: "30 من أصل 38 مشاركًا جرّبوا النموذج الأول قبلها، ونسختي المستقلة لم تُختبر مع مستخدمين بعد.",
+  },
+  more: [
+    { title: "نقطة: نظام كاشير للمطاعم والمقاهي", tag: "Next.js · PostgreSQL", text: "شاشة كاشير بأزرار كبيرة وخطوات قليلة، لأن كل ضغطة زائدة تكلّف وقتًا في الزحمة.", points: ["لوحة طلبات مباشرة", "قائمة طعام برمز QR", "فاتورة ضريبية مبسطة"] },
+    { title: "البيجر الرقمي", tag: "HTML · JavaScript · Node.js", text: "بديل لأجهزة النداء في المطاعم. يتابع العميل طلبه من جواله بدون تحميل تطبيق.", points: ["مسح الرمز ثم متابعة الطلب", "تنبيه عند الجاهزية"] },
+  ],
+  skills: {
+    title: "المهارات",
+    groups: [
+      ["أبحاث المستخدم", "الاستبيانات واختبار سهولة الاستخدام، والتقييم بمعايير نيلسن، وتحليل النتائج"],
+      ["التصميم", "Figma، النماذج الأولية، هندسة المعلومات، الواجهات العربية والإنجليزية"],
+      ["سهولة الوصول", "تطبيق معايير WCAG، والتصميم الشامل"],
+      ["التقنية", "HTML وCSS وJavaScript وNext.js وNode.js وPostgreSQL وPower BI وExcel"],
+    ],
+  },
+  contact: { title: "لنتعارف", text: "متاح للعمل. راسلني عن وظيفة أو مشروع أو حتى سؤال.", email: "البريد", place: "مكة وجدة، السعودية" },
+};
+
+const en: typeof ar = {
+  name: "Jawad Basif",
+  nav: { about: "About", projects: "Projects", skills: "Skills", contact: "Contact" },
+  other: "العربية",
+  skip: "Skip to content",
+  hero: {
+    status: "Available for work",
+    subtitle: "UX designer and final-year Human-Computer Interaction student",
+    text: "I design digital services that make sense to someone in a hurry, to an older user, and to people reading in Arabic or English.",
+    cta: "Try RAKNA",
+    cta2: "Get to know me",
+    alt1: "RAKNA home screen in Arabic",
+    alt2: "The same screen in English, mirrored",
+  },
+  about: {
+    title: "I started in the field, then found design",
+    text: [
+      "I'm Jawad. I study Human-Computer Interaction in the Software Engineering department at Umm Al-Qura University, and I graduate in 2027.",
+      "Before design, I managed catering stock for the Haramain High-Speed Railway, prepared camp-readiness reports ahead of Hajj, and set up devices for field teams during the season. I saw how people use technology under real pressure, and that guides my design today.",
+      "Outside my studies, I like building products people actually use.",
+    ],
+    pathTitle: "Where I've worked",
+    path: [
+      ["2026", "Historic Jeddah Program, Ministry of Culture", "IT and UI/UX design intern. I work on the website and contributed ideas for improving the Wsl platform."],
+      ["2026", "Almasiah, Hajj season", "IT support specialist. I set up computers, printers and Zebra devices for field teams."],
+      ["2025", "Rehlat wa Manafe", "I tracked camp readiness across the Holy Sites and prepared the reports and site plans."],
+      ["2024", "Haramain High-Speed Railway", "Storekeeper with Abu Aljadayel, responsible for catering stock."],
+    ],
+  },
+  projects: { title: "Some of my projects" },
+  rakna: {
+    title: "RAKNA: try it yourself",
+    text: "An independent version I made on my own, separate from the graduation project. It helps you find, book and pay for parking, and its look changes with the Saudi seasons.",
+    start: "Start the demo",
+    open: "Open it in its own page",
+    frame: "Interactive RAKNA prototype",
+    howTitle: "What to try",
+    how: [
+      "Tap English at the top, then sign in with any number starting 05. The code is 1234.",
+      "Add a car, then start a parking session.",
+      "In Account, open Seasonal theme and pick Ramadan or Hajj.",
+      "Switch the language and watch the whole layout mirror.",
+    ],
+    note: "All data is sample data and no real payment is made. The app may ask for your location. I used AI tools to help write the code.",
+    seasons: [["ram", "Ramadan"], ["eid", "Eid"], ["har", "Hajj"], ["nat", "National Day"]],
+    resTitle: "The idea began as a graduation project",
+    resText: "In a team of six, we redesigned the Mawgif parking experience. We surveyed 54 users, then tested two prototypes with 36 and 38 people. These are the results for the team's version:",
+    res: [
+      ["70.3", "85.3", "Usability score (SUS), out of 100"],
+      ["67.5", "80.0", "The same score for ages 45 and over"],
+      ["90.5%", "95.0%", "Tasks completed"],
+    ],
+    from: "was",
+    limit: "30 of the 38 people had already used the first prototype, and my independent version has not been tested with users yet.",
+  },
+  more: [
+    { title: "Nuqta: point of sale for restaurants and cafés", tag: "Next.js · PostgreSQL", text: "A cashier screen with large buttons and few steps, because every extra tap costs time in a rush.", points: ["Live order board", "QR menu", "Simplified tax invoice"] },
+    { title: "Digital Pager", tag: "HTML · JavaScript · Node.js", text: "A replacement for restaurant pagers. Customers follow their order on their own phone, with no app to install.", points: ["Scan, then follow the order", "Alert when it is ready"] },
+  ],
+  skills: {
+    title: "Skills",
+    groups: [
+      ["User research", "Surveys, usability testing, Nielsen heuristic evaluation and analysis"],
+      ["Design", "Figma, prototyping, information architecture, Arabic and English interfaces"],
+      ["Accessibility", "Applying WCAG and inclusive design"],
+      ["Technology", "HTML, CSS, JavaScript, Next.js, Node.js, PostgreSQL, Power BI and Excel"],
+    ],
+  },
+  contact: { title: "Let's get to know each other", text: "I'm available for work. Write to me about a role, a project or just a question.", email: "Email", place: "Makkah and Jeddah, Saudi Arabia" },
+};
+
+export const content = { ar, en };
